@@ -1,0 +1,58 @@
+{
+  "note": "FP64 Lanczos+Chebyshev diagnostic quantities (not part of the exact integer Collatz-Wielandt certificate).",
+  "sector0": {
+    "n_orb": 530688,
+    "sym_group_order": 8,
+    "rho_fp64": 77.90012671828518,
+    "lam2_fp64": 76.38911204884509,
+    "lmin_fp64": -3.549095971512854,
+    "internal_gap_fp64": 1.511014669440087,
+    "vmin": 4.360837977666242e-06,
+    "vmax": 0.3881321812903937,
+    "dynamic_range": 89004.03621464231,
+    "H_XX_over_J": -20.95006335914026,
+    "H_ZZ_over_J": -20.95006335914492
+  },
+  "sector1": {
+    "n_orb": 1055232,
+    "sym_group_order": 4,
+    "rho_fp64": 77.57187826946823,
+    "lam2_fp64": 75.56408417755465,
+    "lmin_fp64": -4.493145381819222,
+    "internal_gap_fp64": 2.007794091913581,
+    "vmin": 5.657965786629588e-06,
+    "vmax": 0.1066112124554207,
+    "dynamic_range": 18842.6753493906,
+    "H_XX_over_J": -15.70649516073239,
+    "H_ZZ_over_J": -25.86538310873584
+  },
+  "sector2": {
+    "n_orb": 530688,
+    "sym_group_order": 8,
+    "rho_fp64": 77.43530219815923,
+    "lam2_fp64": 74.53107284579926,
+    "lmin_fp64": -5.435301563436253,
+    "internal_gap_fp64": 2.904229352359977,
+    "vmin": 5.281663432490989e-06,
+    "vmax": 0.05184025481679676,
+    "dynamic_range": 9815.137878323187,
+    "H_XX_over_J": -13.9003417842558,
+    "H_ZZ_over_J": -27.53496041390343
+  },
+  "single_site_Z_overlaps": {
+    "psi1_Z_000_psi0_corner": 0.7200080422861539,
+    "psi1_Z_010_psi0_y_edge": 0.6722304310822617,
+    "psi1_Z_001_psi0_z_edge": 0.8312400964823004,
+    "psi1_Z_011_psi0_face_center": 0.7934809879381224,
+    "psi2_Z_100_psi0_mid_edge": 0.5969100515323893,
+    "psi2_Z_110_psi0_mid_face": 0.5477649313250578,
+    "psi2_Z_101_psi0_mid_z_face": 0.7310918294597463,
+    "psi2_Z_111_psi0_cube_center": 0.6845363548075051
+  },
+  "perron_slack_budget_uint32": {
+    "sector0_dh0_hi_77900127": {"budget": 3117.36, "random_half_slack": 14308.1, "ratio": 0.217874},
+    "sector0_dh1_hi_77900128": {"budget": 14183.1, "random_half_slack": 14308.1, "ratio": 0.991263},
+    "sector1_dl0_lo_77571878": {"budget": 10855.5, "random_half_slack": 18863.3, "ratio": 0.575485},
+    "sector1_dl1_lo_77571877": {"budget": 51141.8, "random_half_slack": 18863.3, "ratio": 2.71118}
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "problem": "PC-252",
+  "problem_id": "PC-000252",
+  "title": "Thermal self-correction in the three-dimensional Bacon-Shor Hamiltonian",
+  "scope": "Open 3x3x3 Bacon-Shor cube minimum single-site-Z spectral path barrier (V2 milestone); thermodynamic-limit question remains open.",
+  "license_code": "Apache-2.0",
+  "license_data_and_text": "CC-BY-4.0",
+  "checker_verdict": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L3",
+    "score": 328251,
+    "objective": 328251,
+    "improves_record": true,
+    "barrier_lower": 327314,
+    "barrier_upper": 328251,
+    "message": "Certified enclosure of the minimum spectral path barrier"
+  },
+  "tamper_suite": {
+    "passed": 16,
+    "total": 16
+  },
+  "exact_gmp_70digit": {
+    "scale_exp": 70,
+    "sector0_lo": "779001267182868292539356008599835619921439957459446655381792908532081006",
+    "sector0_hi": "779001267182868292539356008599835619921439957459446655381792908532081012",
+    "sector1_lo": "775718782694599089716601854533521935216816488699491556078819704249320715",
+    "sector1_hi": "775718782694599089716601854533521935216816488699491556078819704249320718",
+    "sector2_lo": "774353021981590132702817953831095084373499530366441749914187054117400426",
+    "sector2_hi": "774353021981590132702817953831095084373499530366441749914187054117400427",
+    "barrier_lo_int": "3282484488269202822754154066313684704623468759955099302973204282760288",
+    "barrier_hi_int": "3282484488269202822754154066313684704623468759955099302973204282760297",
+    "barrier_width_int": "9",
+    "E2_minus_E0_lo_int": "4648245201278159836538054768740535547940427093004905467605854414680579",
+    "E2_minus_E0_hi_int": "4648245201278159836538054768740535547940427093004905467605854414680586",
+    "E2_minus_E0_width_int": "7"
+  },
+  "files": {
+    "LICENSE": {
+      "bytes": 3505,
+      "sha256": "891225f7958d46182019c53a95f59942ede7244921e7af9adf95277e82193add"
+    },
+    "README.md": {
+      "bytes": 4534,
+      "sha256": "ff278c59afc45bf6162f3e1a9e2e29ea56f5d85e23eb62e3ac853c2d3470c7f1"
+    },
+    "log.md": {
+      "bytes": 7361,
+      "sha256": "1ff6731bdab7c3fb765e17751f6a227b64a4aaf8a9caee104d6f95b9041e6999"
+    },
+    "proof.md": {
+      "bytes": 19885,
+      "sha256": "bc9e6ec681b6f2452197f3eddb3efe8f1d2ae73eaccb76cb18c20684d72d9ea2"
+    },
+    "results/check_output.txt": {
+      "bytes": 233,
+      "sha256": "79d1980a28e177b0b30544792f28cd37b9072c8297a09cf6a436d65644416a28"
+    },
+    "results/exact_V0.bin": {
+      "bytes": 17512712,
+      "sha256": "e31c16e19776610f1a9fa8c2410571c1423617f959959f3db333d42a84124667"
+    },
+    "results/exact_V1.bin": {
+      "bytes": 34822664,
+      "sha256": "8de67f62da7c08b08f393d90fd9cf0c9f01a8e628f9bba62afcaa06177973e59"
+    },
+    "results/exact_V2.bin": {
+      "bytes": 17512712,
+      "sha256": "82ccfc65a70d3f8d6a306c28d4428846469fd574456bf42b424879c779d4e3a8"
+    },
+    "results/exact_cert_receipt.json": {
+      "bytes": 1385,
+      "sha256": "c3f359522ffa3977d2caa253af60dad701c7d154529a16c19dad123b87c25d18"
+    },
+    "results/fp64_diagnostics.json": {
+      "bytes": 2225,
+      "sha256": "c05a39d6c1493e8e27d4e14937e510a7ce0da689418b04e144851d9a3a07de0d"
+    },
+    "results/tamper_summary.json": {
+      "bytes": 2405,
+      "sha256": "61456cad1d87fc6146e0972b6969e52810b0f39478e2576c101e7269457cf258"
+    },
+    "src/audit_u32_and_exact.py": {
+      "bytes": 9135,
+      "sha256": "3b4a2b152b529b4bda67f0e6f94d3540472991821ef118437e3845b617afdbdf"
+    },
+    "src/certify_exact_fix320.cpp": {
+      "bytes": 21224,
+      "sha256": "cb55c47939c9ecff16fbfd737f2e1e14dc7b140fd4909897932b39f68dc5b94f"
+    },
+    "src/exact_slack_audit.cpp": {
+      "bytes": 3442,
+      "sha256": "f3b29adca540a1f6f7aee52f73510552af2a27f692f999ceced453524c77eb7a"
+    },
+    "src/independent_verify_gmp.cpp": {
+      "bytes": 8252,
+      "sha256": "fc6e6c17f5fefdfe25d3caf0f31f038a70a27fc2fbd53b216f61fcf3b5448f66"
+    },
+    "src/opt_u32_v13_all.cpp": {
+      "bytes": 18712,
+      "sha256": "3a825ce9cb9c7826644181db5a8eb7ce8b1e21b8747c6f47e68514597966fb1c"
+    },
+    "src/opt_u32_v14_dioph.cpp": {
+      "bytes": 17503,
+      "sha256": "67d5977ff50c4e28859898862820317327a0bb5ccf9996f4256426006bd97af4"
+    },
+    "src/solve_sym_fp.cpp": {
+      "bytes": 15768,
+      "sha256": "bb775f27dc5e0db7d4a8500e9c57a9c7cede60f78ed5c6ff9577aec9fb38eb41"
+    },
+    "src/tamper_test.py": {
+      "bytes": 4977,
+      "sha256": "f300da064afe22261d0972c66f149303a42d05d5ea2da423150668f8c96e61be"
+    },
+    "submission/certificate.json": {
+      "bytes": 45,
+      "sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55"
+    },
+    "submission/vectors.u32le": {
+      "bytes": 33554432,
+      "sha256": "7c7d4022a2335e4b5b76d447b46c8656438b38eb9699aa60fbd56aebff5a900e"
+    },
+    "trace/events.jsonl": {
+      "bytes": 334052,
+      "sha256": "fe93158f33405bc1bd1aafb1f8e814029be9601f9c6f83cce4e49edbaedc6773"
+    },
+    "verify.sh": {
+      "bytes": 1245,
+      "sha256": "b716b5a8f17c92b5ee6c2d070ece12949e3178c6bafaf4f4b7c43f67998607b5"
+    }
+  }
+}

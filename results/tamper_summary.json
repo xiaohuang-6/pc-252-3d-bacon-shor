@@ -1,0 +1,97 @@
+{
+  "baseline": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L3",
+    "score": 328251,
+    "objective": 328251,
+    "improves_record": true,
+    "barrier_lower": 327314,
+    "barrier_upper": 328251,
+    "message": "Certified enclosure of the minimum spectral path barrier"
+  },
+  "passed": 16,
+  "total": 16,
+  "cases": [
+    {
+      "test": "01_missing_vectors",
+      "rejected": true,
+      "message": "FileNotFoundError"
+    },
+    {
+      "test": "02_truncated_vectors",
+      "rejected": true,
+      "message": "Invalid file size for vectors.u32le"
+    },
+    {
+      "test": "03_extended_vectors",
+      "rejected": true,
+      "message": "Invalid file size for vectors.u32le"
+    },
+    {
+      "test": "04_zero_entry_sector0",
+      "rejected": true,
+      "message": "Every spectral vector component must be strictly positive"
+    },
+    {
+      "test": "05_zero_entry_sector1",
+      "rejected": true,
+      "message": "Every spectral vector component must be strictly positive"
+    },
+    {
+      "test": "06_symlink_vectors",
+      "rejected": true,
+      "message": "OSError"
+    },
+    {
+      "test": "07_extra_json_key",
+      "rejected": true,
+      "message": "Expected exactly method and path in certificate.json"
+    },
+    {
+      "test": "08_duplicate_json_key",
+      "rejected": true,
+      "message": "Duplicate JSON key"
+    },
+    {
+      "test": "09_bool_mask",
+      "rejected": true,
+      "message": "Sector masks must be integers in 0 through 7"
+    },
+    {
+      "test": "10_float_mask",
+      "rejected": true,
+      "message": "Expected finite JSON integers"
+    },
+    {
+      "test": "11_out_of_range_mask",
+      "rejected": true,
+      "message": "Sector masks must be integers in 0 through 7"
+    },
+    {
+      "test": "12_two_site_jump",
+      "rejected": true,
+      "message": "A single-site Z step must flip exactly one plane parity"
+    },
+    {
+      "test": "13_wrong_endpoint",
+      "rejected": true,
+      "message": "The path must run from sector 0 to sector 7"
+    },
+    {
+      "test": "14_unknown_method",
+      "rejected": true,
+      "message": "Unknown certificate method"
+    },
+    {
+      "test": "15_nonfinite_constant",
+      "rejected": true,
+      "message": "Expected finite JSON integers"
+    },
+    {
+      "test": "16_giant_integer",
+      "rejected": true,
+      "message": "Integer token exceeds 15 digits"
+    }
+  ]
+}
